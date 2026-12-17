@@ -9,6 +9,7 @@ GitHub Pages at <https://dskorinov.github.io/smatty-docs-privacy/>:
 | Smatty Patty | `#smatty-patty` |
 | Smatty Musician | `#smatty-musician` |
 | Smatty Docs | `#smatty-docs` |
+| Smatty Detective | `#smatty-detective` |
 
 Each app's Play listing points here. When an app's policy changes, edit only
 its section and its "Last updated" date. A new app gets a new section and a
