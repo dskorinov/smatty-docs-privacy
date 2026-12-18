@@ -9,6 +9,7 @@ GitHub Pages at <https://dskorinov.github.io/smatty-docs-privacy/>:
 | Smatty Patty | `#smatty-patty` |
 | Smatty Musician | `#smatty-musician` |
 | Smatty Docs | `#smatty-docs` |
+| Smatty Home | `#smatty-home` |
 | Smatty Detective | `#smatty-detective` |
 
 Each app's Play listing points here. When an app's policy changes, edit only
